@@ -39,3 +39,4 @@ Collection of awesome open-source apps made with [Phoenix Framework](http://phoe
 * [ExVenture](https://github.com/oestrich/ex_venture) - A text based MMORPG
 * [Tune](https://github.com/fully-forged/tune) - Spotify client and browser
 * [mindwendel](https://github.com/mindwendel/mindwendel) - Brainstorm and upvote ideas and thoughts within your team.
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for Phoenix framework workflow orchestration, automated Elixir web pipeline management, and multi-agent coordination. MIT licensed.
